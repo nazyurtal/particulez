@@ -1,7 +1,5 @@
 # particulez
 
-Turn images and shapes into interactive dot patterns in your browser.
+Make interactive dot patterns from shapes, images or the first frame of a video.
 
-- Start with a shape, an image, or the first frame of a video.
-- Adjust dot size, spacing, colors, and depth. Add motion and pointer effects.
-- Export a frame as SVG or PNG, or keep the animation and interactions in a standalone HTML file.
+Open `index.html`, choose a source and adjust dot spacing, depth and motion. Export a still as SVG or PNG, or save an interactive HTML file.
