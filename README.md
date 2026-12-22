@@ -1,7 +1,19 @@
 # particulez
 
-Make interactive dot patterns from shapes, images or the first frame of a video.
+Turn a shape, image or video frame into a field of dots that reacts to the pointer.
 
 [Open particulez](https://nazyurtal.github.io/particulez/)
 
-Open `index.html`, choose a source and adjust dot spacing, depth and motion. Export a still as SVG or PNG, or save an interactive HTML file.
+## How to use
+
+1. Choose a built-in shape or upload a file. Videos use the first frame.
+2. Switch between fill and outline, then set the dot shape, size, spacing and colors.
+3. Adjust depth and motion. Move the pointer over the preview to test the interaction.
+
+## Export
+
+Choose SVG or PNG for a still image. Save a standalone HTML file to keep motion and pointer effects.
+
+## Run locally
+
+Download the repository and open `index.html` in a browser. No build step is required.
